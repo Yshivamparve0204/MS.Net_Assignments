@@ -1,0 +1,17 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\day6_EmpLib.csproj.AssemblyReference.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\day6_EmpLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\day6_EmpLib.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\day6_EmpLib.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\day6_EmpLib.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\bin\Debug\net8.0\day6_EmpLib.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\bin\Debug\net8.0\day6_EmpLib.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\bin\Debug\net8.0\day6_EmpLib.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\bin\Debug\net8.0\day6_BVS.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\bin\Debug\net8.0\day6_CustomAttributes.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\bin\Debug\net8.0\day6_BVS.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\bin\Debug\net8.0\day6_CustomAttributes.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\day6_Emp.D5877AFF.Up2Date
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\day6_EmpLib.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\refint\day6_EmpLib.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\day6_EmpLib.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_EmpLib\obj\Debug\net8.0\ref\day6_EmpLib.dll

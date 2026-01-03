@@ -1,0 +1,6 @@
+C:\Users\IET\Desktop\MS .Net\Day2\02day3_CMathLib\bin\Debug\02day3_CMathLib.dll
+C:\Users\IET\Desktop\MS .Net\Day2\02day3_CMathLib\bin\Debug\02day3_CMathLib.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\02day3_CMathLib\obj\Debug\02day3_CMathLib.csproj.AssemblyReference.cache
+C:\Users\IET\Desktop\MS .Net\Day2\02day3_CMathLib\obj\Debug\02day3_CMathLib.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\02day3_CMathLib\obj\Debug\02day3_CMathLib.dll
+C:\Users\IET\Desktop\MS .Net\Day2\02day3_CMathLib\obj\Debug\02day3_CMathLib.pdb

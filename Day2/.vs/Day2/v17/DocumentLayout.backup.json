@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|c:\\users\\iet\\desktop\\ms .net\\day2\\day4_mvcapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|solutionrelative:day4_mvcapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|c:\\users\\iet\\desktop\\ms .net\\day2\\day4_mvcapplication\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|solutionrelative:day4_mvcapplication\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|c:\\users\\iet\\desktop\\ms .net\\day2\\day4_mvcapplication\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|solutionrelative:day4_mvcapplication\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|c:\\users\\iet\\desktop\\ms .net\\day2\\day4_mvcapplication\\day10_mvcapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|solutionrelative:day4_mvcapplication\\day10_mvcapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|c:\\users\\iet\\desktop\\ms .net\\day2\\day4_mvcapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|solutionrelative:day4_mvcapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|c:\\users\\iet\\desktop\\ms .net\\day2\\day4_mvcapplication\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|solutionrelative:day4_mvcapplication\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|c:\\users\\iet\\desktop\\ms .net\\day2\\day4_mvcapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|solutionrelative:day4_mvcapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|c:\\users\\iet\\desktop\\ms .net\\day2\\day4_mvcapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09BB0DBF-974E-4D32-9679-FF46961D5DBC}|day4_MvcApplication\\day10_MvcApplication.csproj|solutionrelative:day4_mvcapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DemoController.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Controllers\\DemoController.cs",
+              "RelativeDocumentMoniker": "day4_MvcApplication\\Controllers\\DemoController.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Controllers\\DemoController.cs",
+              "RelativeToolTip": "day4_MvcApplication\\Controllers\\DemoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:38:12.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "day4_MvcApplication\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "day4_MvcApplication\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T10:33:49.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "day4_MvcApplication\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "day4_MvcApplication\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:33:32.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "day4_MvcApplication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "day4_MvcApplication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T10:28:18.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "day4_MvcApplication\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "day4_MvcApplication\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:26:46.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "day10_MvcApplication",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\day10_MvcApplication.csproj",
+              "RelativeDocumentMoniker": "day4_MvcApplication\\day10_MvcApplication.csproj",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\day10_MvcApplication.csproj",
+              "RelativeToolTip": "day4_MvcApplication\\day10_MvcApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-31T10:22:37.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "day4_MvcApplication\\appsettings.json",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\appsettings.json",
+              "RelativeToolTip": "day4_MvcApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T10:23:34.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Program.cs",
+              "RelativeDocumentMoniker": "day4_MvcApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day4_MvcApplication\\Program.cs",
+              "RelativeToolTip": "day4_MvcApplication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:23:28.608Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

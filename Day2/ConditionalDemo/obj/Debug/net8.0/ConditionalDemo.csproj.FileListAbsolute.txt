@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\bin\Debug\net8.0\ConditionalDemo.exe
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\bin\Debug\net8.0\ConditionalDemo.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\bin\Debug\net8.0\ConditionalDemo.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\bin\Debug\net8.0\ConditionalDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\bin\Debug\net8.0\ConditionalDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\ConditionalDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\ConditionalDemo.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\ConditionalDemo.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\ConditionalDemo.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\ConditionalDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\refint\ConditionalDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\ConditionalDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\ConditionalDemo.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\ConditionalDemo\obj\Debug\net8.0\ref\ConditionalDemo.dll

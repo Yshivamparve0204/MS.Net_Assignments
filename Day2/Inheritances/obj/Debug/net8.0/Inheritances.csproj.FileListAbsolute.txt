@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\bin\Debug\net8.0\Inheritances.exe
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\bin\Debug\net8.0\Inheritances.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\bin\Debug\net8.0\Inheritances.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\bin\Debug\net8.0\Inheritances.dll
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\bin\Debug\net8.0\Inheritances.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\Inheritances.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\Inheritances.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\Inheritances.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\Inheritances.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\Inheritances.dll
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\refint\Inheritances.dll
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\Inheritances.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\Inheritances.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\Inheritances\obj\Debug\net8.0\ref\Inheritances.dll

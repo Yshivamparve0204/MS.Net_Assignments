@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "day6_EmpLib/1.0.0": {
+        "dependencies": {
+          "day6_BVS": "1.0.0",
+          "day6_CustomAttributes": "1.0.0"
+        },
+        "runtime": {
+          "day6_EmpLib.dll": {}
+        }
+      },
+      "day6_BVS/1.0.0": {
+        "runtime": {
+          "day6_BVS.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "day6_CustomAttributes/1.0.0": {
+        "runtime": {
+          "day6_CustomAttributes.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "day6_EmpLib/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "day6_BVS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "day6_CustomAttributes/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\bin\Debug\net8.0\01day2_Opps_Interface.exe
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\bin\Debug\net8.0\01day2_Opps_Interface.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\bin\Debug\net8.0\01day2_Opps_Interface.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\bin\Debug\net8.0\01day2_Opps_Interface.dll
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\bin\Debug\net8.0\01day2_Opps_Interface.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\01day2_Opps_Interface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\01day2_Opps_Interface.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\01day2_Opps_Interface.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\01day2_Opps_Interface.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\01day2_Opps_Interface.dll
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\refint\01day2_Opps_Interface.dll
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\01day2_Opps_Interface.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\01day2_Opps_Interface.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\01day2_Opps_Interface\obj\Debug\net8.0\ref\01day2_Opps_Interface.dll

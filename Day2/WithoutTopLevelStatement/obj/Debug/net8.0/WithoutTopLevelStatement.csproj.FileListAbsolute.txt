@@ -1,0 +1,4 @@
+C:\Users\IET\Desktop\MS .Net\Day2\WithoutTopLevelStatement\obj\Debug\net8.0\WithoutTopLevelStatement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\WithoutTopLevelStatement\obj\Debug\net8.0\WithoutTopLevelStatement.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\WithoutTopLevelStatement\obj\Debug\net8.0\WithoutTopLevelStatement.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\WithoutTopLevelStatement\obj\Debug\net8.0\WithoutTopLevelStatement.csproj.CoreCompileInputs.cache

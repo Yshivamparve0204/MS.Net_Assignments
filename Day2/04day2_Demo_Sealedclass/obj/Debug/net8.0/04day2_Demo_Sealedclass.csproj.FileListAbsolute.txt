@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\bin\Debug\net8.0\04day2_Demo_Sealedclass.exe
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\bin\Debug\net8.0\04day2_Demo_Sealedclass.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\bin\Debug\net8.0\04day2_Demo_Sealedclass.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\bin\Debug\net8.0\04day2_Demo_Sealedclass.dll
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\bin\Debug\net8.0\04day2_Demo_Sealedclass.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\04day2_Demo_Sealedclass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\04day2_Demo_Sealedclass.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\04day2_Demo_Sealedclass.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\04day2_Demo_Sealedclass.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\04day2_Demo_Sealedclass.dll
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\refint\04day2_Demo_Sealedclass.dll
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\04day2_Demo_Sealedclass.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\04day2_Demo_Sealedclass.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\04day2_Demo_Sealedclass\obj\Debug\net8.0\ref\04day2_Demo_Sealedclass.dll

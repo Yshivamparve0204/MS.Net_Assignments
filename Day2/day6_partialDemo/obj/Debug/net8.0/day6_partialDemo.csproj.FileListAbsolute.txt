@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\bin\Debug\net8.0\day6_partialDemo.exe
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\bin\Debug\net8.0\day6_partialDemo.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\bin\Debug\net8.0\day6_partialDemo.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\bin\Debug\net8.0\day6_partialDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\bin\Debug\net8.0\day6_partialDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\day6_partialDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\day6_partialDemo.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\day6_partialDemo.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\day6_partialDemo.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\day6_partialDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\refint\day6_partialDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\day6_partialDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\day6_partialDemo.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_partialDemo\obj\Debug\net8.0\ref\day6_partialDemo.dll

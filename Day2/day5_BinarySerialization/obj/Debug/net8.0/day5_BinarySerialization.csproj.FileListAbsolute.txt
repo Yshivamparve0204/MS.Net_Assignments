@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\bin\Debug\net8.0\day5_BinarySerialization.exe
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\bin\Debug\net8.0\day5_BinarySerialization.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\bin\Debug\net8.0\day5_BinarySerialization.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\bin\Debug\net8.0\day5_BinarySerialization.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\bin\Debug\net8.0\day5_BinarySerialization.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\day5_BinarySerialization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\day5_BinarySerialization.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\day5_BinarySerialization.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\day5_BinarySerialization.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\day5_BinarySerialization.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\refint\day5_BinarySerialization.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\day5_BinarySerialization.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\day5_BinarySerialization.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day5_BinarySerialization\obj\Debug\net8.0\ref\day5_BinarySerialization.dll

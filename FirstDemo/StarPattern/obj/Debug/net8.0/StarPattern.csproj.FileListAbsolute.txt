@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\bin\Debug\net8.0\StarPattern.exe
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\bin\Debug\net8.0\StarPattern.deps.json
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\bin\Debug\net8.0\StarPattern.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\bin\Debug\net8.0\StarPattern.dll
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\bin\Debug\net8.0\StarPattern.pdb
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\StarPattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\StarPattern.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\StarPattern.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\StarPattern.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\StarPattern.dll
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\refint\StarPattern.dll
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\StarPattern.pdb
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\StarPattern.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\FirstDemo\StarPattern\obj\Debug\net8.0\ref\StarPattern.dll

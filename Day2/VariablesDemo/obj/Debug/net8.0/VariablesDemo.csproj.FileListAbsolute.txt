@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\bin\Debug\net8.0\VariablesDemo.exe
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\bin\Debug\net8.0\VariablesDemo.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\bin\Debug\net8.0\VariablesDemo.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\bin\Debug\net8.0\VariablesDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\bin\Debug\net8.0\VariablesDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\VariablesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\VariablesDemo.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\VariablesDemo.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\VariablesDemo.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\VariablesDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\refint\VariablesDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\VariablesDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\VariablesDemo.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\VariablesDemo\obj\Debug\net8.0\ref\VariablesDemo.dll

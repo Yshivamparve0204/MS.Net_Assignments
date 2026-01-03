@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\bin\Debug\net8.0\05day2_Notepad.exe
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\bin\Debug\net8.0\05day2_Notepad.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\bin\Debug\net8.0\05day2_Notepad.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\bin\Debug\net8.0\05day2_Notepad.dll
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\bin\Debug\net8.0\05day2_Notepad.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\05day2_Notepad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\05day2_Notepad.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\05day2_Notepad.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\05day2_Notepad.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\05day2_Notepad.dll
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\refint\05day2_Notepad.dll
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\05day2_Notepad.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\05day2_Notepad.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\05day2_Notepad\obj\Debug\net8.0\ref\05day2_Notepad.dll

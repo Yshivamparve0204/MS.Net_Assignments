@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\bin\Debug\net8.0\FileIo.exe
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\bin\Debug\net8.0\FileIo.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\bin\Debug\net8.0\FileIo.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\bin\Debug\net8.0\FileIo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\bin\Debug\net8.0\FileIo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\FileIo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\FileIo.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\FileIo.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\FileIo.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\FileIo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\refint\FileIo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\FileIo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\FileIo.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\FileIo\obj\Debug\net8.0\ref\FileIo.dll

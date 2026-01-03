@@ -1,0 +1,11 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\bin\Debug\net8.0\day6_CustomAttributes.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\bin\Debug\net8.0\day6_CustomAttributes.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\bin\Debug\net8.0\day6_CustomAttributes.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\obj\Debug\net8.0\day6_CustomAttributes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\obj\Debug\net8.0\day6_CustomAttributes.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\obj\Debug\net8.0\day6_CustomAttributes.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\obj\Debug\net8.0\day6_CustomAttributes.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\obj\Debug\net8.0\day6_CustomAttributes.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\obj\Debug\net8.0\refint\day6_CustomAttributes.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\obj\Debug\net8.0\day6_CustomAttributes.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_CustomAttributes\obj\Debug\net8.0\ref\day6_CustomAttributes.dll

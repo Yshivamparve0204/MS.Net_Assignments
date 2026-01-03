@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\bin\Debug\net8.0\day4_CollectionDemo.exe
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\bin\Debug\net8.0\day4_CollectionDemo.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\bin\Debug\net8.0\day4_CollectionDemo.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\bin\Debug\net8.0\day4_CollectionDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\bin\Debug\net8.0\day4_CollectionDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\day4_CollectionDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\day4_CollectionDemo.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\day4_CollectionDemo.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\day4_CollectionDemo.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\day4_CollectionDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\refint\day4_CollectionDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\day4_CollectionDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\day4_CollectionDemo.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day4_CollectionDemo\obj\Debug\net8.0\ref\day4_CollectionDemo.dll

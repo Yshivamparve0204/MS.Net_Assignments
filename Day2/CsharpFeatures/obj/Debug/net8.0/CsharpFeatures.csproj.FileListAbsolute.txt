@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\bin\Debug\net8.0\CsharpFeatures.exe
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\bin\Debug\net8.0\CsharpFeatures.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\bin\Debug\net8.0\CsharpFeatures.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\bin\Debug\net8.0\CsharpFeatures.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\bin\Debug\net8.0\CsharpFeatures.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\CsharpFeatures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\CsharpFeatures.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\CsharpFeatures.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\CsharpFeatures.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\CsharpFeatures.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\refint\CsharpFeatures.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\CsharpFeatures.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\CsharpFeatures.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\CsharpFeatures\obj\Debug\net8.0\ref\CsharpFeatures.dll

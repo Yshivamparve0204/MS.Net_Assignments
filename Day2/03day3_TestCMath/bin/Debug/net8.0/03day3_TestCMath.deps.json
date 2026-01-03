@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "03day3_TestCMath/1.0.0": {
+        "dependencies": {
+          "02day3_CMathLib": "1.0.0"
+        },
+        "runtime": {
+          "03day3_TestCMath.dll": {}
+        }
+      },
+      "02day3_CMathLib/1.0.0": {
+        "runtime": {
+          "02day3_CMathLib.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "03day3_TestCMath/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "02day3_CMathLib/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

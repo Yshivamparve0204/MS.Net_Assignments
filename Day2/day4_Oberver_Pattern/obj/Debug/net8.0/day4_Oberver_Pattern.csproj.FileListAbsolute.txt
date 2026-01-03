@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\bin\Debug\net8.0\day4_Oberver_Pattern.exe
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\bin\Debug\net8.0\day4_Oberver_Pattern.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\bin\Debug\net8.0\day4_Oberver_Pattern.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\bin\Debug\net8.0\day4_Oberver_Pattern.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\bin\Debug\net8.0\day4_Oberver_Pattern.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\day4_Oberver_Pattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\day4_Oberver_Pattern.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\day4_Oberver_Pattern.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\day4_Oberver_Pattern.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\day4_Oberver_Pattern.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\refint\day4_Oberver_Pattern.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\day4_Oberver_Pattern.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\day4_Oberver_Pattern.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day4_Oberver_Pattern\obj\Debug\net8.0\ref\day4_Oberver_Pattern.dll

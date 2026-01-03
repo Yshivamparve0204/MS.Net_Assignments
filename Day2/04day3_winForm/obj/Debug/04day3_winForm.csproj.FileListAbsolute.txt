@@ -1,0 +1,10 @@
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\bin\Debug\04day3_winForm.exe.config
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\bin\Debug\04day3_winForm.exe
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\bin\Debug\04day3_winForm.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\obj\Debug\04day3_winForm.csproj.AssemblyReference.cache
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\obj\Debug\_04day3_winForm.Form1.resources
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\obj\Debug\_04day3_winForm.Properties.Resources.resources
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\obj\Debug\04day3_winForm.csproj.GenerateResource.cache
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\obj\Debug\04day3_winForm.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\obj\Debug\04day3_winForm.exe
+C:\Users\IET\Desktop\MS .Net\Day2\04day3_winForm\obj\Debug\04day3_winForm.pdb

@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\bin\Debug\net8.0\Garbage-Collector.exe
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\bin\Debug\net8.0\Garbage-Collector.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\bin\Debug\net8.0\Garbage-Collector.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\bin\Debug\net8.0\Garbage-Collector.dll
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\bin\Debug\net8.0\Garbage-Collector.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\Garbage-Collector.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\Garbage-Collector.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\Garbage-Collector.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\Garbage-Collector.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\Garbage-Collector.dll
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\refint\Garbage-Collector.dll
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\Garbage-Collector.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\Garbage-Collector.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\Garbage-Collector\obj\Debug\net8.0\ref\Garbage-Collector.dll

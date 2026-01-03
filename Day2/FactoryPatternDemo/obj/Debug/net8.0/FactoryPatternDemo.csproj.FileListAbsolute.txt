@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\bin\Debug\net8.0\FactoryPatternDemo.exe
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\bin\Debug\net8.0\FactoryPatternDemo.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\bin\Debug\net8.0\FactoryPatternDemo.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\bin\Debug\net8.0\FactoryPatternDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\bin\Debug\net8.0\FactoryPatternDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\FactoryPatternDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\FactoryPatternDemo.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\FactoryPatternDemo.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\FactoryPatternDemo.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\FactoryPatternDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\refint\FactoryPatternDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\FactoryPatternDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\FactoryPatternDemo.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\FactoryPatternDemo\obj\Debug\net8.0\ref\FactoryPatternDemo.dll

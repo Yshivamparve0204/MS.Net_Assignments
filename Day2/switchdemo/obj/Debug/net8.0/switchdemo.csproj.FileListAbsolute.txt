@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\bin\Debug\net8.0\switchdemo.exe
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\bin\Debug\net8.0\switchdemo.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\bin\Debug\net8.0\switchdemo.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\bin\Debug\net8.0\switchdemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\bin\Debug\net8.0\switchdemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\switchdemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\switchdemo.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\switchdemo.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\switchdemo.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\switchdemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\refint\switchdemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\switchdemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\switchdemo.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\switchdemo\obj\Debug\net8.0\ref\switchdemo.dll

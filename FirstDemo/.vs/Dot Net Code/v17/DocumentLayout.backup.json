@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IET\\Desktop\\MS .Net\\FirstDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79F5108D-D8BE-4DF8-9D25-EA0390C3B05B}|StarPattern\\StarPattern.csproj|c:\\users\\iet\\desktop\\ms .net\\firstdemo\\starpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79F5108D-D8BE-4DF8-9D25-EA0390C3B05B}|StarPattern\\StarPattern.csproj|solutionrelative:starpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 380,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\MS .Net\\FirstDemo\\StarPattern\\Program.cs",
+              "RelativeDocumentMoniker": "StarPattern\\Program.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\MS .Net\\FirstDemo\\StarPattern\\Program.cs",
+              "RelativeToolTip": "StarPattern\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:03:38.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 20,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

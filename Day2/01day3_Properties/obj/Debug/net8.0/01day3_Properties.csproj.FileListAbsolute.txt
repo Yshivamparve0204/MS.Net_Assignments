@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\bin\Debug\net8.0\01day3_Properties.exe
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\bin\Debug\net8.0\01day3_Properties.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\bin\Debug\net8.0\01day3_Properties.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\bin\Debug\net8.0\01day3_Properties.dll
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\bin\Debug\net8.0\01day3_Properties.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\01day3_Properties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\01day3_Properties.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\01day3_Properties.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\01day3_Properties.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\01day3_Properties.dll
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\refint\01day3_Properties.dll
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\01day3_Properties.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\01day3_Properties.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\01day3_Properties\obj\Debug\net8.0\ref\01day3_Properties.dll

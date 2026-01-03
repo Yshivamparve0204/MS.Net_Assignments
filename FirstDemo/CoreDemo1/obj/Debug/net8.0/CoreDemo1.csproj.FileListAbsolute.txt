@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\bin\Debug\net8.0\CoreDemo1.exe
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\bin\Debug\net8.0\CoreDemo1.deps.json
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\bin\Debug\net8.0\CoreDemo1.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\bin\Debug\net8.0\CoreDemo1.dll
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\bin\Debug\net8.0\CoreDemo1.pdb
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\CoreDemo1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\CoreDemo1.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\CoreDemo1.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\CoreDemo1.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\CoreDemo1.dll
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\refint\CoreDemo1.dll
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\CoreDemo1.pdb
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\CoreDemo1.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\FirstDemo\CoreDemo1\obj\Debug\net8.0\ref\CoreDemo1.dll

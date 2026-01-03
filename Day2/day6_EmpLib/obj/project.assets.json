@@ -1,0 +1,121 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "day6_BVS/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/day6_BVS.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/day6_BVS.dll": {}
+        }
+      },
+      "day6_CustomAttributes/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/day6_CustomAttributes.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/day6_CustomAttributes.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "day6_BVS/1.0.0": {
+      "type": "project",
+      "path": "../day6_BVS/day6_BVS.csproj",
+      "msbuildProject": "../day6_BVS/day6_BVS.csproj"
+    },
+    "day6_CustomAttributes/1.0.0": {
+      "type": "project",
+      "path": "../day6_CustomAttributes/day6_CustomAttributes.csproj",
+      "msbuildProject": "../day6_CustomAttributes/day6_CustomAttributes.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "day6_BVS >= 1.0.0",
+      "day6_CustomAttributes >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\IET\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day6_EmpLib\\day6_EmpLib.csproj",
+      "projectName": "day6_EmpLib",
+      "projectPath": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day6_EmpLib\\day6_EmpLib.csproj",
+      "packagesPath": "C:\\Users\\IET\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day6_EmpLib\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\IET\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day6_BVS\\day6_BVS.csproj": {
+              "projectPath": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day6_BVS\\day6_BVS.csproj"
+            },
+            "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day6_CustomAttributes\\day6_CustomAttributes.csproj": {
+              "projectPath": "C:\\Users\\IET\\Desktop\\MS .Net\\Day2\\day6_CustomAttributes\\day6_CustomAttributes.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

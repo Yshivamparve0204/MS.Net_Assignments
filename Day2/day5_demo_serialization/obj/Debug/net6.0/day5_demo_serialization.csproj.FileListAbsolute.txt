@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\bin\Debug\net6.0\day5_demo_serialization.exe
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\bin\Debug\net6.0\day5_demo_serialization.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\bin\Debug\net6.0\day5_demo_serialization.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\bin\Debug\net6.0\day5_demo_serialization.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\bin\Debug\net6.0\day5_demo_serialization.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\day5_demo_serialization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\day5_demo_serialization.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\day5_demo_serialization.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\day5_demo_serialization.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\day5_demo_serialization.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\refint\day5_demo_serialization.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\day5_demo_serialization.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\day5_demo_serialization.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day5_demo_serialization\obj\Debug\net6.0\ref\day5_demo_serialization.dll

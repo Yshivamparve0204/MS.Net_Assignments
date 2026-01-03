@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\bin\Debug\net8.0\LoginApplication.exe
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\bin\Debug\net8.0\LoginApplication.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\bin\Debug\net8.0\LoginApplication.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\bin\Debug\net8.0\LoginApplication.dll
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\bin\Debug\net8.0\LoginApplication.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\LoginApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\LoginApplication.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\LoginApplication.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\LoginApplication.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\LoginApplication.dll
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\refint\LoginApplication.dll
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\LoginApplication.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\LoginApplication.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\LoginApplication\obj\Debug\net8.0\ref\LoginApplication.dll

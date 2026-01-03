@@ -1,0 +1,10 @@
+hello welcome to file handling in .net
+FileIo.Program+Emp
+FileIo.Program+Emp
+FileIo.Program+Emp
+FileIo.Program+Emp
+FileIo.Program+Emp
+FileIo.Program+Emp
+FileIo.Program+Emp
+FileIo.Program+Emp
+FileIo.Program+Emp

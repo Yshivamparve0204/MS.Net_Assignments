@@ -1,0 +1,4 @@
+C:\Users\IET\Desktop\MS .Net\Day2\InterfaceDemo1\obj\Debug\net8.0\InterfaceDemo1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\InterfaceDemo1\obj\Debug\net8.0\InterfaceDemo1.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\InterfaceDemo1\obj\Debug\net8.0\InterfaceDemo1.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\InterfaceDemo1\obj\Debug\net8.0\InterfaceDemo1.csproj.CoreCompileInputs.cache

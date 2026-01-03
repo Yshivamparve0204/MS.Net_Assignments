@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\bin\Debug\net8.0\06day3_event_and_delegate.exe
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\bin\Debug\net8.0\06day3_event_and_delegate.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\bin\Debug\net8.0\06day3_event_and_delegate.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\bin\Debug\net8.0\06day3_event_and_delegate.dll
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\bin\Debug\net8.0\06day3_event_and_delegate.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\06day3_event_and_delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\06day3_event_and_delegate.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\06day3_event_and_delegate.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\06day3_event_and_delegate.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\06day3_event_and_delegate.dll
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\refint\06day3_event_and_delegate.dll
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\06day3_event_and_delegate.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\06day3_event_and_delegate.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\06day3_event_and_delegate\obj\Debug\net8.0\ref\06day3_event_and_delegate.dll

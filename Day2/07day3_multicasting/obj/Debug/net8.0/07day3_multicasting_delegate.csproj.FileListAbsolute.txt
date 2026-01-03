@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\bin\Debug\net8.0\07day3_multicasting_delegate.exe
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\bin\Debug\net8.0\07day3_multicasting_delegate.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\bin\Debug\net8.0\07day3_multicasting_delegate.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\bin\Debug\net8.0\07day3_multicasting_delegate.dll
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\bin\Debug\net8.0\07day3_multicasting_delegate.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\07day3_multicasting_delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\07day3_multicasting_delegate.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\07day3_multicasting_delegate.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\07day3_multicasting_delegate.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\07day3_multicasting_delegate.dll
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\refint\07day3_multicasting_delegate.dll
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\07day3_multicasting_delegate.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\07day3_multicasting_delegate.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\07day3_multicasting\obj\Debug\net8.0\ref\07day3_multicasting_delegate.dll

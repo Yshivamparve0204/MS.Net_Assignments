@@ -1,0 +1,7 @@
+C:\Users\IET\Desktop\MS .Net\FirstDemo\Standard\bin\Debug\Standard.exe.config
+C:\Users\IET\Desktop\MS .Net\FirstDemo\Standard\bin\Debug\Standard.exe
+C:\Users\IET\Desktop\MS .Net\FirstDemo\Standard\bin\Debug\Standard.pdb
+C:\Users\IET\Desktop\MS .Net\FirstDemo\Standard\obj\Debug\Standard.csproj.AssemblyReference.cache
+C:\Users\IET\Desktop\MS .Net\FirstDemo\Standard\obj\Debug\Standard.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\FirstDemo\Standard\obj\Debug\Standard.exe
+C:\Users\IET\Desktop\MS .Net\FirstDemo\Standard\obj\Debug\Standard.pdb

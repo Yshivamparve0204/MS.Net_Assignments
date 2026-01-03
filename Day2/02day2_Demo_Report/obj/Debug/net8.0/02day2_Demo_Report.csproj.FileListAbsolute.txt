@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\bin\Debug\net8.0\02day2_Demo_Report.exe
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\bin\Debug\net8.0\02day2_Demo_Report.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\bin\Debug\net8.0\02day2_Demo_Report.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\bin\Debug\net8.0\02day2_Demo_Report.dll
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\bin\Debug\net8.0\02day2_Demo_Report.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\02day2_Demo_Report.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\02day2_Demo_Report.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\02day2_Demo_Report.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\02day2_Demo_Report.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\02day2_Demo_Report.dll
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\refint\02day2_Demo_Report.dll
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\02day2_Demo_Report.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\02day2_Demo_Report.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\02day2_Demo_Report\obj\Debug\net8.0\ref\02day2_Demo_Report.dll

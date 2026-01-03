@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\bin\Debug\net8.0\day7_LINQ1.exe
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\bin\Debug\net8.0\day7_LINQ1.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\bin\Debug\net8.0\day7_LINQ1.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\bin\Debug\net8.0\day7_LINQ1.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\bin\Debug\net8.0\day7_LINQ1.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\day7_LINQ1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\day7_LINQ1.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\day7_LINQ1.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\day7_LINQ1.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\day7_LINQ1.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\refint\day7_LINQ1.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\day7_LINQ1.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\day7_LINQ1.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day7_LINQ1\obj\Debug\net8.0\ref\day7_LINQ1.dll

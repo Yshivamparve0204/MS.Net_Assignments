@@ -1,0 +1,1 @@
+Create Table  Employee ( Eid int,Ename varchar(50),EAddress varchar(50) );

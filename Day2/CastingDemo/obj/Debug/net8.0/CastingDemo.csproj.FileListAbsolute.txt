@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\bin\Debug\net8.0\CastingDemo.exe
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\bin\Debug\net8.0\CastingDemo.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\bin\Debug\net8.0\CastingDemo.runtimeconfig.json
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\bin\Debug\net8.0\CastingDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\bin\Debug\net8.0\CastingDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\CastingDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\CastingDemo.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\CastingDemo.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\CastingDemo.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\CastingDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\refint\CastingDemo.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\CastingDemo.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\CastingDemo.genruntimeconfig.cache
+C:\Users\IET\Desktop\MS .Net\Day2\CastingDemo\obj\Debug\net8.0\ref\CastingDemo.dll

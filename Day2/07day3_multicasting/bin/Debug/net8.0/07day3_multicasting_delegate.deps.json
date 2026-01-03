@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "07day3_multicasting_delegate/1.0.0": {
+        "runtime": {
+          "07day3_multicasting_delegate.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "07day3_multicasting_delegate/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

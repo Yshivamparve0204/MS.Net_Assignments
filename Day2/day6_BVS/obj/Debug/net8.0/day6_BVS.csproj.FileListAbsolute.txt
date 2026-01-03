@@ -1,0 +1,11 @@
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\bin\Debug\net8.0\day6_BVS.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\bin\Debug\net8.0\day6_BVS.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\bin\Debug\net8.0\day6_BVS.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\obj\Debug\net8.0\day6_BVS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\obj\Debug\net8.0\day6_BVS.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\obj\Debug\net8.0\day6_BVS.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\obj\Debug\net8.0\day6_BVS.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\obj\Debug\net8.0\day6_BVS.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\obj\Debug\net8.0\refint\day6_BVS.dll
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\obj\Debug\net8.0\day6_BVS.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\day6_BVS\obj\Debug\net8.0\ref\day6_BVS.dll

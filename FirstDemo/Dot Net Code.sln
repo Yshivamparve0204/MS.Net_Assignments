@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Standard", "Standard\Standard.csproj", "{A0B8A800-7910-4693-B7D3-C9893E8B0C1A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core", "Core\Core.csproj", "{F0125200-B75B-4DC0-8D39-E116800342D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarPattern", "StarPattern\StarPattern.csproj", "{79F5108D-D8BE-4DF8-9D25-EA0390C3B05B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0B8A800-7910-4693-B7D3-C9893E8B0C1A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0B8A800-7910-4693-B7D3-C9893E8B0C1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0B8A800-7910-4693-B7D3-C9893E8B0C1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0B8A800-7910-4693-B7D3-C9893E8B0C1A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0125200-B75B-4DC0-8D39-E116800342D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0125200-B75B-4DC0-8D39-E116800342D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0125200-B75B-4DC0-8D39-E116800342D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0125200-B75B-4DC0-8D39-E116800342D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79F5108D-D8BE-4DF8-9D25-EA0390C3B05B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79F5108D-D8BE-4DF8-9D25-EA0390C3B05B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79F5108D-D8BE-4DF8-9D25-EA0390C3B05B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79F5108D-D8BE-4DF8-9D25-EA0390C3B05B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1584488-C07F-48B9-865D-CD108BE0B619}
+	EndGlobalSection
+EndGlobal

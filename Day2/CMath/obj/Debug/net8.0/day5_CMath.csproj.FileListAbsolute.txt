@@ -1,0 +1,11 @@
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\bin\Debug\net8.0\day5_CMath.deps.json
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\bin\Debug\net8.0\day5_CMath.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\bin\Debug\net8.0\day5_CMath.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\obj\Debug\net8.0\day5_CMath.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\obj\Debug\net8.0\day5_CMath.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\obj\Debug\net8.0\day5_CMath.AssemblyInfo.cs
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\obj\Debug\net8.0\day5_CMath.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\obj\Debug\net8.0\day5_CMath.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\obj\Debug\net8.0\refint\day5_CMath.dll
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\obj\Debug\net8.0\day5_CMath.pdb
+C:\Users\IET\Desktop\MS .Net\Day2\CMath\obj\Debug\net8.0\ref\day5_CMath.dll
